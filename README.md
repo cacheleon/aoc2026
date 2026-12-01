@@ -1,2 +1,18 @@
-# aoc2026
-My solutions to the Advent of Code 2026
+# Advent of Code 2026
+
+My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
+
+| Day | Part 1 | Part 2 | Language |
+| :---: | :---: | :---: | :--- |
+| 01 | [⭐](day1/part1) | [⭐](day1/part2) | ARM64 Assembly |
+| 02 | — | — | — |
+| 03 | — | — | — |
+| 04 | — | — | — |
+| 05 | — | — | — |
+| 06 | — | — | — |
+| 07 | — | — | — |
+| 08 | — | — | — |
+| 09 | — | — | — |
+| 10 | — | — | — |
+| 11 | — | — | — |
+| 12 | — | — | — |
