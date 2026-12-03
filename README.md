@@ -6,8 +6,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 | :---: | :---: | :---: | :--- |
 | 01 | [⭐](day1/part1) | [⭐](day1/part2) | ARM64 Assembly |
 | 02 | [⭐](day2/part1) | [⭐](day2/part2) | Haskell |
-| 02 | [⭐](day3/part1) | [⭐](day3/part2) | Ruby |
-| 03 | — | — | — |
+| 03 | [⭐](day3/part1) | [⭐](day3/part2) | Ruby |
 | 04 | — | — | — |
 | 05 | — | — | — |
 | 06 | — | — | — |
