@@ -17,7 +17,6 @@ buttons =
   |> String.trim()
   |> String.split()
   |> Enum.map(fn s -> String.trim_leading(s, "[") |> String.trim_trailing("]") end)
-  # |> IO.inspect() IO.puts je pretty cout
 
 Enum.reduce(1..3, MapSet.new([0]), fn _, seen ->
   seen

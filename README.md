@@ -8,7 +8,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 | 02 | [⭐](day2/part1) | [⭐](day2/part2) | Haskell |
 | 03 | [⭐](day3/part1) | [⭐](day3/part2) | Ruby and bonus C++ |
 | 04 | [⭐](day4/part1) | [⭐](day4/part2) | Ocaml |
-| 05 | — | — | — |
+| 05 | [⭐](day5/part1) | [⭐](day5/part2) | Elixir |
 | 06 | — | — | — |
 | 07 | — | — | — |
 | 08 | — | — | — |
