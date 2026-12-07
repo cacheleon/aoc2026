@@ -10,7 +10,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 | 04 | [⭐](day4/part1) | [⭐](day4/part2) | Ocaml |
 | 05 | [⭐](day5/part1) | [⭐](day5/part2) | Elixir |
 | 06 | [⭐](day6/part1) | [⭐](day6/part2) | Go |
-| 07 | [⭐](day7/part1) | [X](day7/part2) | Lua |
+| 07 | [⭐](day7/part1) | [⭐](day7/part2) | Lua |
 | 08 | — | — | — |
 | 09 | — | — | — |
 | 10 | — | — | — |
