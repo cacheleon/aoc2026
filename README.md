@@ -12,7 +12,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 | 06 | [⭐](day6/part1) | [⭐](day6/part2) | Go |
 | 07 | [⭐](day7/part1) | [⭐](day7/part2) | Lua |
 | 08 | [⭐](day8/part1) | [⭐](day8/part2) | Zig |
-| 09 | — | — | — |
+| 09 | [⭐](day9/part1) | [⭐](day9/part2) | Julia |
 | 10 | — | — | — |
 | 11 | — | — | — |
 | 12 | — | — | — |
